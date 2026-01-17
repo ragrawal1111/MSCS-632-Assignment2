@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "C:\Users\rajiv\OneDrive\Spring 2026\Advanced Programming Languages (MSCS-632-A01)\MSCS-632-Assignment2\part1\section1\calculate_sum.py", line 9, in <module>
+    result = calculate_sum(numbers)
+  File "C:\Users\rajiv\OneDrive\Spring 2026\Advanced Programming Languages (MSCS-632-A01)\MSCS-632-Assignment2\part1\section1\calculate_sum.py", line 3, in calculate_sum
+    total = o  # ERROR: letter 'o' instead of zero
+            ^
+NameError: name 'o' is not defined
